@@ -2,6 +2,7 @@ import QtQuick
 import Quickshell
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 
 FloatingWindow {
     id: root
@@ -212,7 +213,7 @@ FloatingWindow {
                     }
                 }
 
-                DankActionButton {
+                DActionButton {
                     id: closeBtn
                     anchors.right: parent.right
                     anchors.top: parent.top
@@ -259,7 +260,7 @@ FloatingWindow {
                     onClicked: passwordField.forceActiveFocus()
                 }
 
-                DankTextField {
+                DTextField {
                     id: passwordField
 
                     anchors.fill: parent
@@ -295,7 +296,7 @@ FloatingWindow {
                     onClicked: repeatField.forceActiveFocus()
                 }
 
-                DankTextField {
+                DTextField {
                     id: repeatField
 
                     anchors.fill: parent

@@ -3,6 +3,7 @@
     "name": "DankPinentry",
     "description": "GPG/SSH passphrase entry with native DMS modal",
     "version": "0.1.0",
+    "requires_dms": ">=2.0.0",
     "author": "Parthiv Seetharaman",
     "type": "daemon",
     "capabilities": ["authentication", "ipc", "daemon"],
